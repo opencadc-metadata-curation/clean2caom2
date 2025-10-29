@@ -1,4 +1,4 @@
-FROM opencadc/astropy:3.8-slim
+FROM opencadc-metadata-curation/astropy:3.8-slim
 
 RUN apt-get update
 RUN apt-get install -y \
